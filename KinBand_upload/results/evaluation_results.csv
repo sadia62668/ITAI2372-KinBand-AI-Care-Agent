@@ -1,4 +1,0 @@
-Layer,Recall (caught),False alarm rate
-Layer 1: Rules,75%,2.1%
-Layer 2: Isolation Forest,75%,2.4%
-KinBand (both),100%,4.2%
